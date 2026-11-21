@@ -8,7 +8,7 @@
 
 - 🌱 I’m currently learning in **Southeast University** https://seu.edu.bd/
 
-- 👨‍💻 All of my projects are available at https://portfolio-website-blue-seven-66.vercel.app/projects.html
+- 👨‍💻 All of my projects are available at (https://portfolio-website-blue-seven-66.vercel.app/#projects)
 
 - 💬Ask me about
 
