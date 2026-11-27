@@ -1,62 +1,271 @@
 
-<h1 align="center">Hi 👋, I'm Hafizur Rahman</h1>
-<h3 align="center">A passionate frontend developer from Bangladesh</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hafizur-rahman-sd&label=Profile%20views&color=0e75b6&style=flat" alt="hafizur-rahman-sd" /> </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:142B45,100:2583C7&height=230&section=header&text=Hafizur%20Rahman&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Full-Stack%20Software%20Engineer&descSize=18&descAlignY=58&descColor=58A6FF" width="100%" />
 
-- 🔭 I’m currently working on [Hafizur-Rahman-SD](https://github.com/Hafizur-Rahman-SD/Hafizur-Rahman-SD)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Aspiring+Full-Stack+Developer;Building+Modern+Web+Applications;JavaScript+%7C+React+%7C+Node.js+%7C+Next.js;Exploring+Machine+Learning+%26+Data+Analytics;Turning+Ideas+Into+Real-World+Projects" alt="Typing SVG" />
 
-- 🌱 I’m currently learning in **Southeast University** https://seu.edu.bd/
+<br/>
 
-- 👨‍💻 All of my projects are available at (https://portfolio-website-blue-seven-66.vercel.app/#projects)
+<a href="https://github.com/Hafizur-Rahman-SD">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/hafizurrahman-sd/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:hafizurrahman5004@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://portfolio-website-blue-seven-66.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-238636?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
-- 💬Ask me about
+<br/><br/>
 
-• JavaScript
-• React
-• Next.js
-• Node.js
-• MongoDB etc 
+<img src="https://komarev.com/ghpvc/?username=Hafizur-Rahman-SD&label=PROFILE+VIEWS&color=2383C4&style=flat-square" />
 
-- 📫 How to reach me **hafizurrahman5004@gmail.com**
+</div>
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/hafizur-rahman-5583b2206/](https://www.linkedin.com/in/hafizur-rahman-5583b2206/)
+---
 
-- Always learning and building real-world projects.
+## About Me
 
+Hi! I'm **Hafizur Rahman**, a Computer Science and Engineering student at **Southeast University, Bangladesh**.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/hafizur rahman" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hafizur rahman" height="30" width="40" /></a>
-<a href="https://fb.com/md hafizur rahman rony" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="md hafizur rahman rony" height="30" width="40" /></a>
+I'm an aspiring Full-Stack Software Engineer passionate about building practical software solutions and solving real-world problems through technology.
+
+I enjoy working across the development stack, from designing responsive user interfaces to developing backend systems, APIs, and database-driven applications.
+
+Currently, I'm expanding my knowledge in software engineering, data analytics, and machine learning.
+
+- 🎓 Studying Computer Science & Engineering at Southeast University.
+- 💻 Interested in Full-Stack Development and Backend Engineering.
+- 🌱 Currently exploring Next.js, advanced backend development, and Machine Learning.
+- 🧠 Interested in Data Analytics, AI, and Deep Learning.
+- 🔨 Learning by building real-world projects.
+- 🎯 Goal: Become a skilled Software Engineer and contribute to meaningful products.
+
+<br/>
+
+## What I Do
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Full-Stack Development
+
+- Responsive web applications
+- React.js and Next.js
+- JavaScript and modern UI
+- Node.js and Express.js
+- REST API development
+- Authentication systems
+
+</td>
+<td width="50%" valign="top">
+
+### Backend & Databases
+
+- Server-side development
+- API design and integration
+- MongoDB and MySQL
+- Database management
+- CRUD applications
+- Application architecture
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Data & Machine Learning
+
+- Python programming
+- NumPy and Pandas
+- Data analysis
+- Machine Learning fundamentals
+- Model evaluation
+- Exploring Deep Learning
+
+</td>
+<td width="50%" valign="top">
+
+### Software Engineering
+
+- Problem solving
+- Git and GitHub
+- Project development
+- Debugging and testing
+- Deployment
+- Continuous learning
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=js,python,java,c,html,css" />
 </p>
 
+### Frontend Development
 
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-
-
-```:::writing{variant="document" id="74126" title="GitHub README Dark/Light SVG"}```
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./dark_mode.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="./light_mode.svg"
-    />
-    <img
-      src="./dark_mode.svg"
-      alt="Hafizur Rahman GitHub profile card"
-      width="100%"
-    />
-  </picture>
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,bootstrap,tailwind,vite" />
 </p>
-```:::```
 
+### Backend Development
 
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+### Data & Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,tensorflow" />
+</p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,linux" />
+</p>
+
+<br/>
+
+## Featured Projects
+
+Some of the projects I've been working on to improve my development skills and build practical solutions.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01. Portfolio Website
+
+A personal developer portfolio showcasing my skills, projects, and professional journey.
+
+**Tech:** React / Web Technologies
+
+<a href="https://github.com/Hafizur-Rahman-SD/Portfolio-Website-">
+<img src="https://img.shields.io/badge/View%20Project-161B22?style=for-the-badge&logo=github" />
+</a>
+<a href="https://portfolio-website-blue-seven-66.vercel.app/">
+<img src="https://img.shields.io/badge/Live%20Demo-2383C4?style=for-the-badge&logo=vercel" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 02. Job Tracking Application
+
+A job application management platform designed to organize applications, track statuses, and manage interview progress.
+
+**Tech:** React, Node.js, Express, Database
+
+<a href="https://job-tracking-app-one.vercel.app/">
+<img src="https://img.shields.io/badge/Live%20Demo-2383C4?style=for-the-badge&logo=vercel" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03. Mehu's Makeover Salon
+
+A salon management system concept for managing services, customer bookings, and business operations.
+
+**Tech:** React, Node.js, Express, MySQL
+
+<a href="https://github.com/Hafizur-Rahman-SD/mehus-makeover-salon">
+<img src="https://img.shields.io/badge/View%20Project-161B22?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 04. Book Platform
+
+A web-based book platform with authentication and database integration.
+
+**Tech:** Next.js, MongoDB, Better Auth
+
+<a href="https://github.com/Hafizur-Rahman-SD/B13-PH-A8-Book-platfrom">
+<img src="https://img.shields.io/badge/View%20Project-161B22?style=for-the-badge&logo=github" />
+</a>
+<a href="https://b13-ph-a8-book-platfrom-dvxk.vercel.app/">
+<img src="https://img.shields.io/badge/Live%20Demo-2383C4?style=for-the-badge&logo=vercel" />
+</a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hafizur-Rahman-SD&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hafizur-Rahman-SD&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Hafizur-Rahman-SD&theme=github-dark-blue&hide_border=true" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hafizur-Rahman-SD&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" />
+
+</div>
+
+<br/>
+
+## Currently Learning
+
+- Advanced JavaScript and React concepts
+- Next.js and modern web development
+- Backend architecture and API development
+- Database design and optimization
+- Python for Data Analytics
+- Machine Learning and Deep Learning fundamentals
+
+<br/>
+
+## Beyond Coding
+
+Apart from programming, I enjoy exploring new technologies, learning about software architecture, experimenting with creative ideas, and continuously improving my problem-solving skills.
+
+I believe that **great software is built through curiosity, consistency, and continuous learning.**
+
+<br/>
+
+<div align="center">
+
+### Let's Build Something Meaningful!
+
+<a href="mailto:hafizurrahman5004@gmail.com">
+<img src="https://img.shields.io/badge/Let's%20Connect-Contact%20Me-2383C4?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142B45,100:2583C7&height=110&section=footer" width="100%" />
+
+</div>
